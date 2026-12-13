@@ -1,0 +1,17 @@
+# Never commit large archives, embedded runtimes, models, or secrets!
+python_embed/
+models_cache/
+output/
+*.7z
+*.zip
+*.tar.gz
+*.pth
+*.safetensors
+*.onnx
+*.bin
+.env
+*cookie*
+*token*
+*secret*
+__pycache__/
+.DS_Store
