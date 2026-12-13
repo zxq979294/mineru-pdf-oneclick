@@ -31,7 +31,7 @@
 > 因便携运行环境与开源基础模型合计约 **8.4 GB**，超出 GitHub 单文件发布限制，大体积运行环境与公开模型提供夸克、百度网盘双通道同步镜像（所有启动与自检脚本均在 `scripts/` 目录明文开源，透明可审计）：
 
 - **官方最新镜像与实时更新总站（防失效唯一入口）**：https://aiepochlab.pages.dev
-- **通道 1（夸克网盘｜PC 端推荐）**：前往总站 [https://aiepochlab.pages.dev](https://aiepochlab.pages.dev) 获取实时有效转存链接与口令
+- **通道 1（夸克网盘｜PC 端推荐）**：https://pan.quark.cn/s/86f181b64220
 - **通道 2（百度网盘｜兼容备用）**：前往总站 [https://aiepochlab.pages.dev](https://aiepochlab.pages.dev) 获取最新同步提取码
 - **文件 SHA-256 校验值**：随完整便携包版本同步公布于总站，解压前可运行 `scripts/verify_sha256.ps1` 核验
 
