@@ -32,7 +32,7 @@
 
 - **官方最新镜像与实时更新总站（防失效唯一入口）**：https://aiepochlab.pages.dev
 - **通道 1（夸克网盘｜PC 端推荐）**：https://pan.quark.cn/s/86f181b64220
-- **通道 2（百度网盘｜兼容备用）**：前往总站 [https://aiepochlab.pages.dev](https://aiepochlab.pages.dev) 获取最新同步提取码
+- **通道 2（百度网盘｜老牌兼容备用）**：https://pan.baidu.com/s/1fSRRXpMHGOb73K9DP5Vtiw （提取码：`8888`）
 - **文件 SHA-256 校验值**：随完整便携包版本同步公布于总站，解压前可运行 `scripts/verify_sha256.ps1` 核验
 
 ---
